@@ -197,6 +197,16 @@ const readmeNow = await readFile(README, "utf8");
 if (streakPattern.test(readmeNow)) await writeFile(README, readmeNow.replace(streakPattern, streakBlock));
 console.log(`streak card: ${useDemolab ? "streak-stats.demolab.com" : "own fallback"}`);
 
+// The 2026 GitHub Wrapped card comes off once 2026 is over (Tim, 30 Nov 2026). Safe to delete this block after it runs.
+if (Date.now() >= Date.parse("2027-01-01T00:00:00+03:00")) {
+  const wrapped = /^\[!\[bytemel's 2026 on GitHub\]\(https:\/\/gitshine\.com\/[^\n]*\n\n?/m;
+  const r = await readFile(README, "utf8");
+  if (wrapped.test(r)) {
+    await writeFile(README, r.replace(wrapped, ""));
+    console.log("wrapped card: removed");
+  }
+}
+
 // The uptime board beside `whoami`.
 const sites = await checkSites();
 await writeFile(new URL("status-board.svg", ASSETS), renderStatusBoard(sites));
