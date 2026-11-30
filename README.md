@@ -20,6 +20,8 @@
   <img src="https://komarev.com/ghpvc/?username=tim-mwangi&label=profile%20views&color=00c853&style=flat-square" alt="Profile views"/>
 </p>
 
+[![bytemel's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=bytemel&year=2026)](https://gitshine.com/wrapped/bytemel)
+
 ---
 
 <picture>
