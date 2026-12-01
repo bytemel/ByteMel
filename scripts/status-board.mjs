@@ -10,6 +10,8 @@ export const SITES = [
   "mozinigifts.com",
   "weamplifyafrica.org",
   "canvathon-kenya.vercel.app",
+  "romaji-plumbing.vercel.app",
+  "cwt-nairobi.vercel.app",
   "arkaivafrica.com",
   "magotheinnocent.com",
   "docent-drab.vercel.app",

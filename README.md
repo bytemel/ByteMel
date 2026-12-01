@@ -58,6 +58,8 @@ Most of my client code is private. The code I can share is in `./open-source` be
 | [Mozini Gifts](https://www.mozinigifts.com) | Gift shop: storefront, Paystack and WhatsApp checkout, back office |
 | [Amplify Africa](https://www.weamplifyafrica.org) | Site, academy applications with Paystack, admin |
 | [Canvathon Kenya](https://canvathon-kenya.vercel.app) | Design competition: briefs, submissions, judging, results |
+| [Romaji Plumbing](https://romaji-plumbing.vercel.app) | Plumbing service: job requests with SMS tracking, office dashboard, plumber app, quotes and Paystack |
+| [Canva World Tour Nairobi](https://cwt-nairobi.vercel.app) | Event site for the Nairobi stop on 5 Dec 2026 |
 | [Arkaiv](https://arkaivafrica.com) | Governance SaaS |
 | [magotheinnocent.com](https://magotheinnocent.com) | Founder portfolio with its own CMS |
 | [Docent](https://docent-drab.vercel.app) | Animated A to B route links with live tracking |
@@ -142,7 +144,8 @@ today's side quest: Ship it ugly, polish it after
 ### `> ./now`
 
 - Building client systems that keep working when I'm not in the room.
-- Getting Tafsiri onto the Chrome Web Store.
+- Growing Tafsiri now that it is live on the Chrome Web Store.
+- Helping run Canva World Tour Nairobi on 5 December as one of Kenya's Canvassadors.
 - Writing more about what it takes to build for programmes and communities here.
 
 ### `> ./side-quests --hard-mode`
