@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="346" viewBox="0 0 300 346" role="img" aria-label="11 of 12 sites I built are up">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="346" viewBox="0 0 300 346" role="img" aria-label="12 of 12 sites I built are up">
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; }
     .host { fill: #1f2328; }
@@ -41,15 +41,15 @@
   <circle class="dot up" style="animation-delay:1.84s" cx="22" cy="230" r="4" fill="#1a7f37"/>
   <text x="34" y="234" class="host">arkaivafrica.com</text>
   <text x="284" y="234" class="state" fill="#1a7f37" text-anchor="end">up</text>
-  <circle class="dot down" style="animation-delay:2.07s" cx="22" cy="252" r="4" fill="#cf222e"/>
+  <circle class="dot up" style="animation-delay:2.07s" cx="22" cy="252" r="4" fill="#1a7f37"/>
   <text x="34" y="256" class="host">magotheinnocent.com</text>
-  <text x="284" y="256" class="state" fill="#cf222e" text-anchor="end">down</text>
+  <text x="284" y="256" class="state" fill="#1a7f37" text-anchor="end">up</text>
   <circle class="dot up" style="animation-delay:2.30s" cx="22" cy="274" r="4" fill="#1a7f37"/>
   <text x="34" y="278" class="host">docent-drab.vercel.app</text>
   <text x="284" y="278" class="state" fill="#1a7f37" text-anchor="end">up</text>
   <circle class="dot up" style="animation-delay:2.53s" cx="22" cy="296" r="4" fill="#1a7f37"/>
   <text x="34" y="300" class="host">timmwangi.com</text>
   <text x="284" y="300" class="state" fill="#1a7f37" text-anchor="end">up</text>
-  <text x="14" y="332" class="sub">11/12 up, I am on it</text>
+  <text x="14" y="332" class="sub">12/12 up, still running without me</text>
   <rect class="cursor" x="278" y="322" width="7" height="13" fill="#1a7f37"/>
 </svg>

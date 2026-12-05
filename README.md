@@ -119,17 +119,17 @@ Tools I built for the work I do: running programmes, running communities, and wi
 
 <!--PULSE:START-->
 ```text
-contributions, last year .. 2,253
-this week ................. 337
-current streak ............ 12 days 🔥
+contributions, last year .. 2,262
+this week ................. 334
+current streak ............ 13 days 🔥
 longest streak ............ 21 days
 best day .................. 157 on 2026-09-27
 last public push .......... tafsiri, 11d ago
 
 100-day streak challenge
-[██░░░░░░░░░░░░░░░░░░] 12/100
+[███░░░░░░░░░░░░░░░░░] 13/100
 
-today's side quest: Build a thing in under an hour, just because
+today's side quest: Fix the bug I have been ignoring
 ```
 <!--PULSE:END-->
 
