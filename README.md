@@ -119,8 +119,8 @@ Tools I built for the work I do: running programmes, running communities, and wi
 
 <!--PULSE:START-->
 ```text
-contributions, last year .. 2,386
-this week ................. 213
+contributions, last year .. 2,388
+this week ................. 215
 current streak ............ 16 days 🔥
 longest streak ............ 21 days
 best day .................. 157 on 2026-09-27
