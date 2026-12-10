@@ -12,25 +12,6 @@ const README = new URL("../README.md", import.meta.url);
 const START = "<!--PULSE:START-->";
 const END = "<!--PULSE:END-->";
 
-// One of these shows up each day. Add your own.
-const QUESTS = [
-  "Ship something before lunch",
-  "Delete more code than I write",
-  "Build a thing in under an hour, just because",
-  "Fix the bug I have been ignoring",
-  "Write the docs nobody asked for",
-  "Push to production on a Friday (kidding. mostly)",
-  "Make one page load faster",
-  "Try a tool I have never used",
-  "Teach someone one thing I learned this week",
-  "Close a tab I opened in 2025",
-  "Write a post instead of a draft",
-  "Say no to one meeting, say yes to one build",
-  "Automate something I did by hand twice",
-  "Ship it ugly, polish it after",
-];
-
-const STREAK_GOAL = 100;
 
 async function gql(query, variables) {
   const res = await fetch("https://api.github.com/graphql", {
@@ -41,22 +22,6 @@ async function gql(query, variables) {
   const json = await res.json();
   if (json.errors) throw new Error(JSON.stringify(json.errors));
   return json.data;
-}
-
-async function lastPush() {
-  const res = await fetch(`https://api.github.com/users/${USER}/events/public?per_page=50`, {
-    headers: { Authorization: `bearer ${TOKEN}`, Accept: "application/vnd.github+json" },
-  });
-  if (!res.ok) return null;
-  const events = await res.json();
-  return events.find((e) => e.type === "PushEvent" && e.repo.name.toLowerCase() !== `${USER}/${USER}`.toLowerCase()) || null;
-}
-
-function ago(iso) {
-  const mins = Math.round((Date.now() - new Date(iso)) / 60000);
-  if (mins < 60) return `${mins}m ago`;
-  if (mins < 1440) return `${Math.round(mins / 60)}h ago`;
-  return `${Math.round(mins / 1440)}d ago`;
 }
 
 function streaks(days) {
@@ -72,11 +37,6 @@ function streaks(days) {
     longest = Math.max(longest, run);
   }
   return { current, longest };
-}
-
-function bar(value, goal, width = 20) {
-  const filled = Math.min(width, Math.round((value / goal) * width));
-  return "█".repeat(filled) + "░".repeat(width - filled);
 }
 
 function row(label, value) {
@@ -104,25 +64,13 @@ const days = cal.weeks.flatMap((w) => w.contributionDays).map((d) => ({ date: d.
 const { current, longest } = streaks(days);
 const week = days.slice(-7).reduce((sum, d) => sum + d.count, 0);
 const busiest = days.reduce((a, b) => (b.count > a.count ? b : a), days[0]);
-const push = await lastPush();
-
-const now = new Date();
-const dayOfYear = Math.floor((now - new Date(now.getUTCFullYear(), 0, 0)) / 86400000);
-const quest = QUESTS[dayOfYear % QUESTS.length];
-const fire = current >= 30 ? "🔥🔥🔥" : current >= 7 ? "🔥" : current > 0 ? "🌱" : "😴 (time to wake up)";
 
 const lines = [
   row("contributions, last year", cal.totalContributions.toLocaleString("en-US")),
   row("this week", week),
-  row("current streak", `${current} day${current === 1 ? "" : "s"} ${fire}`),
+  row("current streak", `${current} day${current === 1 ? "" : "s"}`),
   row("longest streak", `${longest} days`),
   row("best day", `${busiest.count} on ${busiest.date}`),
-  row("last public push", push ? `${push.repo.name.split("/")[1]}, ${ago(push.created_at)}` : "inside a client repo 🤫"),
-  "",
-  `100-day streak challenge`,
-  `[${bar(current, STREAK_GOAL)}] ${Math.min(current, STREAK_GOAL)}/${STREAK_GOAL}`,
-  "",
-  `today's side quest: ${quest}`,
 ];
 
 const block = [
@@ -197,17 +145,7 @@ const readmeNow = await readFile(README, "utf8");
 if (streakPattern.test(readmeNow)) await writeFile(README, readmeNow.replace(streakPattern, streakBlock));
 console.log(`streak card: ${useDemolab ? "streak-stats.demolab.com" : "own fallback"}`);
 
-// The 2026 GitHub Wrapped card comes off once 2026 is over (Tim, 30 Nov 2026). Safe to delete this block after it runs.
-if (Date.now() >= Date.parse("2027-01-01T00:00:00+03:00")) {
-  const wrapped = /^\[!\[bytemel's 2026 on GitHub\]\(https:\/\/gitshine\.com\/[^\n]*\n\n?/m;
-  const r = await readFile(README, "utf8");
-  if (wrapped.test(r)) {
-    await writeFile(README, r.replace(wrapped, ""));
-    console.log("wrapped card: removed");
-  }
-}
-
-// The uptime board beside `whoami`.
+// The uptime board under Selected work.
 const sites = await checkSites();
 await writeFile(new URL("status-board.svg", ASSETS), renderStatusBoard(sites));
 await writeFile(new URL("status-board-light.svg", ASSETS), renderStatusBoard(sites, THEMES.light));

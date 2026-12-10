@@ -16,39 +16,15 @@
   <a href="https://calendly.com/timmwangi/"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white"/></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tim-mwangi&label=profile%20views&color=00c853&style=flat-square" alt="Profile views"/>
-</p>
-
-[![bytemel's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=bytemel&year=2026)](https://gitshine.com/wrapped/bytemel)
-
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board-light.svg"/>
-  <img src="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board.svg" align="right" width="300" alt="Live uptime of the sites I built, checked every 6 hours"/>
-</picture>
+## About
 
-### `> whoami`
+I'm a product engineer in Nairobi, trained at ALX Software Engineering. I build and run production systems for programmes, communities and growing businesses, usually end to end. I work mostly in Next.js, Supabase and Vercel, with Paystack, M-Pesa, Africa's Talking and Resend for payments, SMS and email.
 
-```js
-const tim = {
-  base:       "Nairobi, Kenya",
-  trainedAt:  "ALX Software Engineering",
-  does:       ["product engineering", "programmes", "community"],
-  ships:      "production systems, end to end, mostly solo",
-  buildsWith: ["Next.js", "Supabase", "Vercel", "Claude Code"],
-  wiredFor:   ["Paystack", "M-Pesa", "Africa's Talking", "Resend"],
-  rule:       "build it so it runs after I leave",
-};
-```
+## Selected work
 
-Most of my client code is private. The code I can share is in `./open-source` below.
-
-<br clear="right"/>
-
-### `> ls ./shipped --2026`
+Most client code is private. These are the live products.
 
 | Project | What it is |
 |---|---|
@@ -66,9 +42,19 @@ Most of my client code is private. The code I can share is in `./open-source` be
 | [Tafsiri](https://github.com/bytemel/tafsiri) | Chrome extension: live meeting captions translated on device (Meet, Teams, Zoom web) |
 | [timmwangi.com](https://timmwangi.com) | My site and blog on a Supabase CMS I built |
 
-### `> ls ./open-source`
+Uptime of these sites, checked every 6 hours:
 
-Tools I built for the work I do: running programmes, running communities, and wiring apps for Kenya.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board-light.svg"/>
+    <img src="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board.svg" width="300" alt="Live uptime of the sites I built, checked every 6 hours"/>
+  </picture>
+</p>
+
+## Open source
+
+Tools for running programmes and communities, and for building apps in Kenya.
 
 | Repo | What it does |
 |---|---|
@@ -88,7 +74,7 @@ Tools I built for the work I do: running programmes, running communities, and wi
 | [site-launch-check](https://github.com/bytemel/site-launch-check) | 20 pre-launch checks for any website, in the browser or one command. [Try it](https://site-launch-check.vercel.app) |
 | [ALX work](https://github.com/search?q=user%3Abytemel+topic%3Aalx&type=repositories) | C and Python from scratch: a UNIX shell, a bytecode interpreter, sorting, binary trees, an AirBnB clone API |
 
-### `> ./activity`
+## Activity
 
 <!--STREAK:START-->
 <p align="center">
@@ -100,67 +86,38 @@ Tools I built for the work I do: running programmes, running communities, and wi
 </p>
 <!--STREAK:END-->
 
+<!--PULSE:START-->
+```text
+contributions, last year .. 2,516
+this week ................. 308
+current streak ............ 17 days
+longest streak ............ 21 days
+best day .................. 157 on 2026-09-27
+```
+<!--PULSE:END-->
+
 <p align="center">
   <a href="https://bytemel.github.io/ByteMel/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game-light.svg"/>
-    <img src="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game.svg" width="100%" alt="Demo: a bot plays Snake on my contribution graph and eats every green day. Click to play."/>
+    <img src="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game.svg" width="100%" alt="A bot plays Snake on my contribution graph. Click to play."/>
   </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://bytemel.github.io/ByteMel/"><img src="https://img.shields.io/badge/%E2%96%B6%20BEAT%20THE%20BOT-insert%20coin-00ff41?style=for-the-badge&labelColor=000000" alt="Beat the bot"/></a><br/>
-  <sub>The bot above just ate my whole year without dying. Think you can match it?</sub>
-</p>
+## Experience
 
-### `> ./pulse --live`
+- Alumni Relations Lead, AfricaHackon
+- Product Manager, Teckid
+- Social media, Hackhouse Africa
+- Community lead at ALX: supported 2,000+ learners and took a cohort of 160+ through to graduation
+- Founder liaison for the first Startup Garage Africa cohort (70+ founders)
+- Canva Canvassador
 
-<!--PULSE:START-->
-```text
-contributions, last year .. 2,516
-this week ................. 308
-current streak ............ 17 days 🔥
-longest streak ............ 21 days
-best day .................. 157 on 2026-09-27
-last public push .......... inside a client repo 🤫
+## Contact
 
-100-day streak challenge
-[███░░░░░░░░░░░░░░░░░] 17/100
-
-today's side quest: Try a tool I have never used
-```
-<!--PULSE:END-->
-
-### `> cat ./off-the-keyboard`
-
-- I run alumni relations at **AfricaHackon** and the socials at **Hackhouse Africa**.
-- I'm product manager at **Teckid**, an online coding school for kids.
-- At **ALX** I supported more than 2,000 learners and walked one cohort of 160+ all the way to graduation.
-- I was the main contact for 70+ founders in the first **Startup Garage Africa** cohort.
-- I'm a Canva Canvassador.
-
-### `> ./now`
-
-- Building client systems that keep working when I'm not in the room.
-- Growing Tafsiri now that it is live on the Chrome Web Store.
-- Helping run Canva World Tour Nairobi on 5 December as one of Kenya's Canvassadors.
-- Writing more about what it takes to build for programmes and communities here.
-
-### `> ./side-quests --hard-mode`
-
-- [ ] Push code 100 days in a row. The counter above keeps me honest.
-- [ ] Ship one small, silly project a month, for no reason at all.
-- [ ] Build something in a language I've never written.
-- [ ] Get a stranger to star one of my repos.
-- [ ] Learn psychology properly, then build something with it.
-- [ ] Get outside more. Weekly, not "when things calm down".
-
-<p align="center">
-  <b>Running a programme, a community or a startup that needs something to work properly?</b><br/>
-  <a href="https://calendly.com/timmwangi/">Book a call</a> or <a href="mailto:timmwangim@gmail.com">email me</a>.
-</p>
+Need a system for a programme, community or startup? [Book a call](https://calendly.com/timmwangi/) or [email me](mailto:timmwangim@gmail.com).
 
 <p align="center">
   <picture>
