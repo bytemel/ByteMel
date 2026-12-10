@@ -22,6 +22,12 @@
 
 I'm a product engineer based in Nairobi. I design, build and run production systems for programmes, communities and growing businesses, usually end to end, and I build them to keep working long after launch.
 
+My work sits where operations meets software. I have run programmes and communities myself, from learner cohorts to founder programmes and alumni networks, so I build from the inside: application and selection flows, payments, bookings, events, customer portals, content systems and the back offices that hold them together.
+
+I take a product from the first conversation to a live system: scoping the problem with the people who will use it, designing the flows, building the product and staying with it after launch. Most of what I ship is used daily by teams across Kenya and the wider region.
+
+I care about software that is fast on a mid-range phone, works on patchy data, handles money correctly and can be run by the team after I hand it over.
+
 ## Selected work
 
 Most client code is private. These are the live products.
