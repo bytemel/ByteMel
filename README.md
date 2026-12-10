@@ -67,7 +67,7 @@ Tools for running programmes and communities, and for building apps in Kenya.
 | [cohort-pulse](https://github.com/bytemel/cohort-pulse) | Drop in a cohort CSV and see who needs a nudge, with a WhatsApp draft for each. [Try it](https://bytemel.github.io/cohort-pulse/) |
 | [paystack-mpesa-kit](https://github.com/bytemel/paystack-mpesa-kit) | M-Pesa and card checkout through Paystack: signed webhooks, server-side amounts, idempotent settlement. [Try the sandbox](https://paystack-mpesa-kit.vercel.app) |
 | [sms-kit-kenya](https://github.com/bytemel/sms-kit-kenya) | Africa's Talking SMS without the surprises: Unicode costs, number cleanup, STOP opt-outs, no double sends. [Try it](https://bytemel.github.io/sms-kit-kenya/) |
-| [site-launch-check](https://github.com/bytemel/site-launch-check) | 20 pre-launch checks for any website, in the browser or one command. [Try it](https://site-launch-check.vercel.app) |
+| [site-launch-check](https://github.com/bytemel/site-launch-check) | 26 pre-launch checks for any website (Google, WhatsApp previews, AI search, speed, security), a fix for each, and a launch playbook with a checklist. [Try it](https://site-launch-check.vercel.app) |
 | [Foundations](https://github.com/search?q=user%3Abytemel+topic%3Aalx&type=repositories) | C and Python from scratch: a UNIX shell, a bytecode interpreter, sorting, binary trees, an AirBnB clone API |
 
 ## Activity
