@@ -78,11 +78,11 @@ Tools for running programmes and communities, and for building apps in Kenya.
 
 ## Experience
 
-- Alumni Relations Lead, AfricaHackon
+- Alumni relations, AfricaHackon
 - Product Manager, Teckid
 - Social media, Hackhouse Africa
-- Community lead at ALX: supported 2,000+ learners and took a cohort of 160+ through to graduation
-- Founder liaison for the first Startup Garage Africa cohort (70+ founders)
+- ALX: supported 2,000+ learners and walked a cohort of 160+ through to graduation
+- Startup Garage Africa: main contact for 70+ founders in the first cohort
 - Canva Canvassador
 
 ## Contact
