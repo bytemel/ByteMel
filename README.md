@@ -20,7 +20,7 @@
 
 ## About
 
-I'm a product engineer in Nairobi, trained at ALX Software Engineering. I build and run production systems for programmes, communities and growing businesses, usually end to end. I work mostly in Next.js, Supabase and Vercel, with Paystack, M-Pesa, Africa's Talking and Resend for payments, SMS and email.
+I'm a product engineer based in Nairobi. I design, build and run production systems for programmes, communities and growing businesses, usually end to end, and I build them to keep working long after launch.
 
 ## Selected work
 
@@ -31,16 +31,16 @@ Most client code is private. These are the live products.
 | [AfriESG Metrics](https://afriesg.africa) | ESG platform: public site and CMS, multi-tenant product app, data collection tool |
 | [Epic Prime Investments](https://epicprime.co.ke) | Land sales site, customer portal, back office CRM |
 | [Nawiri Sisters Foundation](https://nawirisisters.org) | Donations, events, ticketing, CMS |
-| [Mozini Gifts](https://www.mozinigifts.com) | Gift shop: storefront, Paystack and WhatsApp checkout, back office |
-| [Amplify Africa](https://www.weamplifyafrica.org) | Site, academy applications with Paystack, admin |
+| [Mozini Gifts](https://www.mozinigifts.com) | Gift shop: storefront, M-Pesa, card and WhatsApp checkout, back office |
+| [Amplify Africa](https://www.weamplifyafrica.org) | Site, academy applications with online payment, admin |
 | [Canvathon Kenya](https://canvathon-kenya.vercel.app) | Design competition: briefs, submissions, judging, results |
-| [Romaji Plumbing](https://romaji-plumbing.vercel.app) | Plumbing service: job requests with SMS tracking, office dashboard, plumber app, quotes and Paystack |
+| [Romaji Plumbing](https://romaji-plumbing.vercel.app) | Plumbing service: job requests with SMS tracking, office dashboard, plumber app, quotes and online payment |
 | [Canva World Tour Nairobi](https://cwt-nairobi.vercel.app) | Event site for the Nairobi stop on 5 Dec 2026 |
 | [Arkaiv](https://arkaivafrica.com) | Governance SaaS |
 | [magotheinnocent.com](https://magotheinnocent.com) | Founder portfolio with its own CMS |
 | [Docent](https://docent-drab.vercel.app) | Animated A to B route links with live tracking |
 | [Tafsiri](https://github.com/bytemel/tafsiri) | Chrome extension: live meeting captions translated on device (Meet, Teams, Zoom web) |
-| [timmwangi.com](https://timmwangi.com) | My site and blog on a Supabase CMS I built |
+| [timmwangi.com](https://timmwangi.com) | My site and blog, on a CMS I built |
 
 ## Open source
 
@@ -48,21 +48,21 @@ Tools for running programmes and communities, and for building apps in Kenya.
 
 | Repo | What it does |
 |---|---|
-| [docent](https://github.com/bytemel/docent) | Directions as a short animated route in one link, built for Kenyan phones and data. Next.js, Supabase. [Try it](https://docent-drab.vercel.app) |
+| [docent](https://github.com/bytemel/docent) | Directions as a short animated route in one link, built for Kenyan phones and data. [Try it](https://docent-drab.vercel.app) |
 | [tafsiri](https://github.com/bytemel/tafsiri) | Chrome extension: live meeting translation that runs on your own computer with Chrome's built-in AI. [Install it](https://chromewebstore.google.com/detail/tafsiri-live-meeting-tran/jabmecmcfkdnnkkiehnfokifbbfbbkbd) |
-| [apply-desk](https://github.com/bytemel/apply-desk) | Pick a cohort fairly: blind review, even reviewer workloads, conflicts handed on, harsh and lenient reviewers evened out, ranked shortlist. Neon, Vercel. [Try it](https://apply-desk-omega.vercel.app/m/demo#key=demo) |
-| [ask-the-room](https://github.com/bytemel/ask-the-room) | Live Q&A for panels: questions from phones, upvotes, moderation and a projector view; 300 phones cost one database read every 2 seconds. Neon, Vercel. [Try it](https://ask-the-room.vercel.app/r/demo) |
+| [apply-desk](https://github.com/bytemel/apply-desk) | Pick a cohort fairly: blind review, even reviewer workloads, conflicts handed on, harsh and lenient reviewers evened out, ranked shortlist. [Try it](https://apply-desk-omega.vercel.app/m/demo#key=demo) |
+| [ask-the-room](https://github.com/bytemel/ask-the-room) | Live Q&A for panels: questions from phones, upvotes, moderation and a projector view; 300 phones cost one database read every 2 seconds. [Try it](https://ask-the-room.vercel.app/r/demo) |
 | [mpesa-match](https://github.com/bytemel/mpesa-match) | Paste an M-Pesa statement and a member list: who paid, who paid part, who owes, and money from strangers. Runs in the browser. [Try it](https://mpesa-match.vercel.app/?sample) |
-| [mentor-hours](https://github.com/bytemel/mentor-hours) | Office hours for hubs and cohorts: mentors open slots, founders book with one link, Postgres makes double booking impossible. Neon, Vercel. [Try it](https://mentor-hours.vercel.app/b/demo) |
-| [campaign-links](https://github.com/bytemel/campaign-links) | A short link per channel, so you know if WhatsApp, LinkedIn or the posters brought the applicants. Link previews counted apart. Neon, Vercel. [Try it](https://campaign-links-theta.vercel.app/s/demo) |
-| [event-feedback](https://github.com/bytemel/event-feedback) | One QR on the last slide, 30-second answers, live Net Promoter Score before people leave. Neon, Vercel. [Try it](https://event-feedback-ten.vercel.app/f/demo) |
+| [mentor-hours](https://github.com/bytemel/mentor-hours) | Office hours for hubs and cohorts: mentors open slots, founders book with one link, Postgres makes double booking impossible. [Try it](https://mentor-hours.vercel.app/b/demo) |
+| [campaign-links](https://github.com/bytemel/campaign-links) | A short link per channel, so you know if WhatsApp, LinkedIn or the posters brought the applicants. Link previews counted apart. [Try it](https://campaign-links-theta.vercel.app/s/demo) |
+| [event-feedback](https://github.com/bytemel/event-feedback) | One QR on the last slide, 30-second answers, live Net Promoter Score before people leave. [Try it](https://event-feedback-ten.vercel.app/f/demo) |
 | [judging-desk](https://github.com/bytemel/judging-desk) | Fair scoring for hackathons and competitions: cancels out harsh and lenient judges, flags gaps and conflicts. [Try it](https://bytemel.github.io/judging-desk/) |
 | [event-checkin](https://github.com/bytemel/event-checkin) | Door check-in on a phone that keeps working when the wifi dies, with QR tickets and two-phone merge. [Try it](https://bytemel.github.io/event-checkin/) |
 | [cohort-pulse](https://github.com/bytemel/cohort-pulse) | Drop in a cohort CSV and see who needs a nudge, with a WhatsApp draft for each. [Try it](https://bytemel.github.io/cohort-pulse/) |
 | [paystack-mpesa-kit](https://github.com/bytemel/paystack-mpesa-kit) | M-Pesa and card checkout through Paystack: signed webhooks, server-side amounts, idempotent settlement. [Try the sandbox](https://paystack-mpesa-kit.vercel.app) |
 | [sms-kit-kenya](https://github.com/bytemel/sms-kit-kenya) | Africa's Talking SMS without the surprises: Unicode costs, number cleanup, STOP opt-outs, no double sends. [Try it](https://bytemel.github.io/sms-kit-kenya/) |
 | [site-launch-check](https://github.com/bytemel/site-launch-check) | 20 pre-launch checks for any website, in the browser or one command. [Try it](https://site-launch-check.vercel.app) |
-| [ALX work](https://github.com/search?q=user%3Abytemel+topic%3Aalx&type=repositories) | C and Python from scratch: a UNIX shell, a bytecode interpreter, sorting, binary trees, an AirBnB clone API |
+| [Foundations](https://github.com/search?q=user%3Abytemel+topic%3Aalx&type=repositories) | C and Python from scratch: a UNIX shell, a bytecode interpreter, sorting, binary trees, an AirBnB clone API |
 
 ## Activity
 
@@ -81,7 +81,7 @@ Tools for running programmes and communities, and for building apps in Kenya.
 - Alumni relations, AfricaHackon
 - Product Manager, Teckid
 - Social media, Hackhouse Africa
-- ALX: supported 2,000+ learners and walked a cohort of 160+ through to graduation
+- Supported 2,000+ learners in a pan-African software engineering programme and walked a cohort of 160+ through to graduation
 - Startup Garage Africa: main contact for 70+ founders in the first cohort
 - Canva Canvassador
 
