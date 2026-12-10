@@ -42,16 +42,6 @@ Most client code is private. These are the live products.
 | [Tafsiri](https://github.com/bytemel/tafsiri) | Chrome extension: live meeting captions translated on device (Meet, Teams, Zoom web) |
 | [timmwangi.com](https://timmwangi.com) | My site and blog on a Supabase CMS I built |
 
-Uptime of these sites, checked every 6 hours:
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board-light.svg"/>
-    <img src="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/status-board.svg" width="300" alt="Live uptime of the sites I built, checked every 6 hours"/>
-  </picture>
-</p>
-
 ## Open source
 
 Tools for running programmes and communities, and for building apps in Kenya.
@@ -85,26 +75,6 @@ Tools for running programmes and communities, and for building apps in Kenya.
   </picture>
 </p>
 <!--STREAK:END-->
-
-<!--PULSE:START-->
-```text
-contributions, last year .. 2,525
-this week ................. 293
-current streak ............ 18 days
-longest streak ............ 21 days
-best day .................. 157 on 2026-09-27
-```
-<!--PULSE:END-->
-
-<p align="center">
-  <a href="https://bytemel.github.io/ByteMel/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game-light.svg"/>
-    <img src="https://raw.githubusercontent.com/bytemel/ByteMel/main/assets/snake-game.svg" width="100%" alt="A bot plays Snake on my contribution graph. Click to play."/>
-  </picture>
-  </a>
-</p>
 
 ## Experience
 
