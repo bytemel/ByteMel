@@ -88,9 +88,9 @@ Tools for running programmes and communities, and for building apps in Kenya.
 
 <!--PULSE:START-->
 ```text
-contributions, last year .. 2,516
-this week ................. 308
-current streak ............ 17 days
+contributions, last year .. 2,525
+this week ................. 293
+current streak ............ 18 days
 longest streak ............ 21 days
 best day .................. 157 on 2026-09-27
 ```
